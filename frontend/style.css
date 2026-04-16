@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.contenedor {
+    display: flex;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Panel izquierdo - Control */
+.panel-control {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    width: 250px;
+    min-width: 250px;
+}
+
+.panel-control h2 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.panel-control input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.panel-control button {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 8px;
+    background: #0078d4;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.panel-control button:hover {
+    background: #005fa3;
+}
+
+.panel-control button.limpiar {
+    background: #888;
+}
+
+.panel-control button.limpiar:hover {
+    background: #666;
+}
+
+/* Panel derecho - Tabla */
+.panel-tabla {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    flex: 1;
+}
+
+.panel-tabla h2 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th {
+    background: #0078d4;
+    color: white;
+    padding: 8px;
+    text-align: left;
+}
+
+td {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background: #f5f5f5;
+}
+
+.si { color: red; font-weight: bold; }
+.no { color: green; font-weight: bold; }
+
+.mensaje {
+    text-align: center;
+    color: #888;
+    padding: 20px;
+    font-size: 14px;
+}
